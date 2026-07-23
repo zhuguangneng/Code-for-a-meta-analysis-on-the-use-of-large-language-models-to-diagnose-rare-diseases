@@ -1,0 +1,21 @@
+Study,Model,TP,FP,FN,TN,Risk Level
+Zhang 2024,ChatGPT,16,3,6,75,High risk
+Zhang 2024,GPT-4,17,1,5,77,High risk
+Meng 2025,GPT-4o,50,1,10,9,Low risk
+Meng 2025,GPT-4V,55,2,5,8,Low risk
+Mehta 2025,ChatGPT 4.0,3,8,16,21,Low risk
+Wang 2025,gpt-4o-mini,20,5,4,21,Low risk
+Mori Y 2025,ChatGPT-4.0,66,22,13,50,Low risk
+Zhang 2024,LLaMA,20,46,2,32,Low risk
+Lushington 2025,Claude 3.5,48,42,22,281,Low risk
+Meng 2025,Gemini,57,10,3,0,Low risk
+Mehta 2025,Gemini Advanced 1.5 Pro,13,17,6,12,Low risk
+Wang 2026,DeepSeek-V3,141,178,28,410,Low risk
+Wang 2026,Qwen-32B,123,264,46,324,Low risk
+Costa 2026,GPT-4o,61,37,15,250,Low risk
+Costa 2026,Gemma-3-27B,45,96,31,191,Low risk
+Zhang 2026,GPT-4.5,24,0,21,144,Low risk
+Zhang 2026,GPT-4o,13,0,32,144,Low risk
+Zhang 2026,Deepseek-V3,30,1,15,143,Low risk
+Zhang 2026,Deepseek-R1,27,0,18,144,Low risk
+Kapelushnik 2026,GPT 5.4,10,0,23,33,Low risk
